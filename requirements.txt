@@ -3,3 +3,4 @@ mysqlclient==2.2.0
 gunicorn==21.2.0
 Werkzeug==2.3.7
 requests==2.31.0
+flask-mysqldb==1.0.1
